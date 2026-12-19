@@ -17,8 +17,11 @@
       --paper: #f7f6f4;
       --pink: #ead8d5;
       --pink-light: #f1e5e2;
+
+      /* biji entrance blue */
       --blue: #cbd2d3;
       --blue-light: #e3e7e6;
+
       --text: #55585b;
       --text-light: #77797a;
       --line: #d0d3d2;
@@ -167,43 +170,40 @@
       inset: 0;
       width: 100%;
       height: 100%;
-      display: block;
       object-fit: cover;
       opacity: 0;
-      transform: scale(1.04);
       animation: heroSlide 18s infinite;
+      transform: scale(1.04);
     }
 
-    /* 1枚目 */
-
-    .hero-slide:nth-of-type(1) {
+    .hero-slide:nth-child(1) {
       animation-delay: 0s;
     }
 
-    /* 2枚目 */
-
-    .hero-slide:nth-of-type(2) {
-      animation-delay: -12s;
+    .hero-slide:nth-child(2) {
+      animation-delay: 6s;
     }
 
-    /* 3枚目 */
-
-    .hero-slide:nth-of-type(3) {
-      animation-delay: -6s;
+    .hero-slide:nth-child(3) {
+      animation-delay: 12s;
     }
 
     @keyframes heroSlide {
       0% {
-        opacity: 1;
+        opacity: 0;
         transform: scale(1.04);
       }
 
-      28% {
+      8% {
+        opacity: 1;
+      }
+
+      30% {
         opacity: 1;
         transform: scale(1.10);
       }
 
-      34% {
+      38% {
         opacity: 0;
         transform: scale(1.12);
       }
@@ -241,12 +241,8 @@
     }
 
     @keyframes heroReveal {
-      from {
-        opacity: 0;
-      }
-      to {
-        opacity: 1;
-      }
+      from { opacity: 0; }
+      to { opacity: 1; }
     }
 
     .hero-copy {
@@ -812,13 +808,10 @@
 
     <header class="header">
 
-      <button
-        class="menu-toggle"
+      <button class="menu-toggle"
         aria-label="メニューを開く"
         aria-expanded="false"
-        aria-controls="siteNav"
-        type="button"
-      >☰</button>
+        aria-controls="siteNav">☰</button>
 
       <nav class="nav" id="siteNav">
         <a href="#concept">Concept</a>
@@ -828,19 +821,14 @@
       </nav>
 
       <a class="logo" href="#top">
-        <img
-          src="./55BF295B-546F-4047-AF75-961BA4041981.jpeg"
-          alt="biji hair salon"
-        >
+        <img src="55BF295B-546F-4047-AF75-961BA4041981.jpeg" alt="biji hair salon">
       </a>
 
       <div class="header-reserve">
-        <a
-          class="reserve-button"
-          href="https://www.instagram.com/biji___hairsalon/"
-          target="_blank"
-          rel="noopener"
-        >
+        <a class="reserve-button"
+           href="https://www.instagram.com/biji___hairsalon/"
+           target="_blank"
+           rel="noopener">
           Reserve
           <span>ご予約はこちら</span>
         </a>
@@ -858,21 +846,18 @@
 
           <img
             class="hero-slide"
-            src="./IMG_4205.jpeg"
-            alt="biji hair salon 外観"
-          >
+            src="IMG_4205.jpeg"
+            alt="biji hair salon 外観">
 
           <img
             class="hero-slide"
-            src="./IMG_1015.jpeg"
-            alt="bijiの植物と店内の雰囲気"
-          >
+            src="IMG_1015.jpeg"
+            alt="bijiの植物と店内の雰囲気">
 
           <img
             class="hero-slide"
-            src="./IMG_4404.jpeg"
-            alt="biji hair salon スタッフ"
-          >
+            src="IMG_4404.jpeg"
+            alt="biji hair salon スタッフ">
 
           <span class="hero-caption">HIROSAKI / AOMORI</span>
 
@@ -894,9 +879,8 @@
 
           <div class="concept-photo">
             <img
-              src="./IMG_1016.jpeg"
-              alt="bijiのコンセプトイメージ"
-            >
+              src="IMG_1016.jpeg"
+              alt="bijiのコンセプトイメージ">
           </div>
 
           <div class="concept-copy">
@@ -950,10 +934,7 @@
           <article class="staff-card">
 
             <div class="staff-photo">
-              <img
-                src="./IMG_7086.jpeg"
-                alt="三上舞子 スタイリスト写真"
-              >
+              <img src="IMG_7086.jpeg" alt="三上舞子 スタイリスト写真">
             </div>
 
             <div class="staff-info">
@@ -961,15 +942,14 @@
               <span class="staff-role">Stylist</span>
 
               <p>
-                誠に申し訳ございませんが、ただいま新規のご予約受付を停止しております。
+                誠に申し訳ございませんが、ただいま新規のご予約受付を停止しております。<br>
+				青森⇄東京
               </p>
 
-              <a
-                class="instagram-link"
-                href="https://www.instagram.com/milo_mikami/"
-                target="_blank"
-                rel="noopener"
-              >
+              <a class="instagram-link"
+                 href="https://www.instagram.com/milo_mikami/"
+                 target="_blank"
+                 rel="noopener">
                 Instagram ↗
               </a>
             </div>
@@ -979,10 +959,7 @@
           <article class="staff-card">
 
             <div class="staff-photo">
-              <img
-                src="./biji-sachico.jpg"
-                alt="sachico スタッフ写真"
-              >
+              <img src="IMG_7539.jpeg" alt="sachico スタッフ写真">
             </div>
 
             <div class="staff-info">
@@ -992,17 +969,15 @@
               </span>
 
               <p>
-                ヘッドスパやフェイスワックスなど、
-                リラックスできる時間をご提供します。
-                紹介文は自由に編集できます。
+                フェイシャルワックスで素肌の美しさを引き出し、ヘッドスパで頭だけでなく心と身体まで軽やかに。日々の疲れをそっと解きほぐし、自分をいたわる心地よいひとときをご提供いたします。
+                
+                
               </p>
 
-              <a
-                class="instagram-link"
-                href="https://www.instagram.com/biji_sachico_therapy/"
-                target="_blank"
-                rel="noopener"
-              >
+              <a class="instagram-link"
+                 href="https://www.instagram.com/biji_sachico_therapy/"
+                 target="_blank"
+                 rel="noopener">
                 Instagram ↗
               </a>
             </div>
@@ -1067,26 +1042,28 @@
           </div>
 
           <div class="menu-category">
-            <h3>Head spa &amp; Face wax</h3>
+            <h3>Head spa & Facial wax
+			</h3>
 
             <div class="menu-row">
-              <span>ヘッドスパ</span>
-              <strong>¥ 7,000</strong>
+              <span>ヘッドスパ・アロマドライヘッド</span>
+              <strong>¥ 7,000〜</strong>
             </div>
 
             <div class="menu-row">
-              <span>アロマドライヘッドスパ</span>
-              <strong>¥ 7,000</strong>
+              <span>フェイシャルワックス</span>
+              <strong>¥ 7,560〜</strong>
             </div>
 
             <div class="menu-row">
-              <span>フェイスワックス</span>
-              <strong>¥ 7,000</strong>
+              <span>フェイシャルワックス＋ヘッド</span>
+              <strong>¥ 11,000〜</strong>
             </div>
           </div>
 
           <p class="menu-note">
             ※ 表示価格・その他施術内容詳細は予約ページをご確認ください。
+        
           </p>
 
         </div>
@@ -1111,7 +1088,8 @@
               〒036-8182<br>
               青森県弘前市土手町136-1階<br>
               当店専用の駐車場はございません。駐車場はお店向かい串カツ田中駐車場をオススメしております。<br>
-              ＊現金でのお支払いの場合、一部駐車場代200円〜最大300円をご負担致します。<br>
+              ＊現金でお支払いの場合、一部駐車場代200円〜最大300円をご負担致します。<br>
+			 
               <br>
               ＊カード・PayPayでのお支払い可◯
             </p>
@@ -1125,7 +1103,7 @@
             <h3>Close</h3>
             <p>
               三上　不定休<br>
-              sachico　日曜日
+              sachico　日曜・祝日、他不定休（月2〜3）
             </p>
 
             <h3>Tel</h3>
@@ -1133,12 +1111,10 @@
               電話は現在設置しておりません。インスタグラムからご連絡をお願いいたします。
             </p>
 
-            <a
-              class="reserve-button map-link"
-              href="https://www.google.com/maps/search/?api=1&query=biji%20青森県弘前市土手町136-1"
-              target="_blank"
-              rel="noopener"
-            >
+            <a class="reserve-button map-link"
+               href="https://www.google.com/maps/search/?api=1&query=biji%20青森県弘前市土手町136-1"
+               target="_blank"
+               rel="noopener">
               View Map
               <span>アクセスはこちら</span>
             </a>
@@ -1155,19 +1131,17 @@
               title="biji hair salon Google Map"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen
-            ></iframe>
+              allowfullscreen>
+            </iframe>
           </div>
 
           <div class="access-instagram">
 
             <p>FOLLOW US</p>
 
-            <a
-              href="https://www.instagram.com/biji___hairsalon/"
-              target="_blank"
-              rel="noopener"
-            >
+            <a href="https://www.instagram.com/biji___hairsalon/"
+               target="_blank"
+               rel="noopener">
               <span>Instagram</span>
               <span>↗</span>
             </a>
@@ -1187,10 +1161,7 @@
     <footer class="footer">
 
       <div class="footer-logo">
-        <img
-          src="./55BF295B-546F-4047-AF75-961BA4041981.jpeg"
-          alt="biji hair salon"
-        >
+        <img src="55BF295B-546F-4047-AF75-961BA4041981.jpeg" alt="biji hair salon">
       </div>
 
       <p>HAIR SALON / HIROSAKI, AOMORI</p>
@@ -1216,41 +1187,37 @@
     const menuButton = document.querySelector(".menu-toggle");
     const navigation = document.querySelector(".nav");
 
-    if (menuButton && navigation) {
+    menuButton.addEventListener("click", () => {
 
-      menuButton.addEventListener("click", () => {
+      const isOpen = navigation.classList.toggle("is-open");
 
-        const isOpen = navigation.classList.toggle("is-open");
+      menuButton.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+      );
 
-        menuButton.setAttribute(
-          "aria-expanded",
-          String(isOpen)
-        );
+      menuButton.setAttribute(
+        "aria-label",
+        isOpen ? "メニューを閉じる" : "メニューを開く"
+      );
 
-        menuButton.setAttribute(
-          "aria-label",
-          isOpen ? "メニューを閉じる" : "メニューを開く"
-        );
+      menuButton.textContent = isOpen ? "×" : "☰";
 
-        menuButton.textContent = isOpen ? "×" : "☰";
+    });
 
-      });
+    navigation.querySelectorAll("a").forEach((link) => {
 
-      navigation.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
 
-        link.addEventListener("click", () => {
+        navigation.classList.remove("is-open");
 
-          navigation.classList.remove("is-open");
-
-          menuButton.setAttribute("aria-expanded", "false");
-          menuButton.setAttribute("aria-label", "メニューを開く");
-          menuButton.textContent = "☰";
-
-        });
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "メニューを開く");
+        menuButton.textContent = "☰";
 
       });
 
-    }
+    });
   </script>
 
 </body>
